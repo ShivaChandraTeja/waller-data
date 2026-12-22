@@ -69921,14 +69921,14 @@
             },
             {
                 "id": 9,
-                "question": "Q9. Under the three-tier ODF Plus village categorisation, a \u2018Model\u2019 village is characterised by:",
+                "question": "Q10. The GOBARdhan initiative, an umbrella programme under SBM-G Phase II, primarily converts cattle dung and organic waste into:",
                 "options": [
-                    "Managing only solid waste",
-                    "Managing only liquid waste",
-                    "Managing both solid and liquid waste, maintaining visual cleanliness, and displaying ODF Plus messaging",
-                    "Managing neither solid nor liquid waste but achieving 100% toilet coverage"
+                    "Drinking water and desalinated brine",
+                    "Biogas/Compressed Biogas and organic manure/bio-slurry",
+                    "Synthetic fertilisers and industrial chemicals",
+                    "Construction-grade cement"
                 ],
-                "answer": "Managing both solid and liquid waste, maintaining visual cleanliness, and displaying ODF Plus messaging",
+                "answer": "Biogas/Compressed Biogas and organic manure/bio-slurry",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -70194,14 +70194,14 @@
             },
             {
                 "id": 30,
-                "question": "Q10. The GOBARdhan initiative, an umbrella programme under SBM-G Phase II, primarily converts cattle dung and organic waste into:",
+                "question": "Q9. Under the three-tier ODF Plus village categorisation, a \u2018Model\u2019 village is characterised by:",
                 "options": [
-                    "Drinking water and desalinated brine",
-                    "Biogas/Compressed Biogas and organic manure/bio-slurry",
-                    "Synthetic fertilisers and industrial chemicals",
-                    "Construction-grade cement"
+                    "Managing only solid waste",
+                    "Managing only liquid waste",
+                    "Managing both solid and liquid waste, maintaining visual cleanliness, and displaying ODF Plus messaging",
+                    "Managing neither solid nor liquid waste but achieving 100% toilet coverage"
                 ],
-                "answer": "Biogas/Compressed Biogas and organic manure/bio-slurry",
+                "answer": "Managing both solid and liquid waste, maintaining visual cleanliness, and displaying ODF Plus messaging",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -71834,97 +71834,6 @@
             },
             {
                 "id": 29,
-                "question": "Q20. As per the OECD\u2019s assessment, India\u2019s growth momentum is expected to moderate towards late 2026 primarily due to risks including persistent inflation and:",
-                "options": [
-                    "A sharp decline in domestic consumption",
-                    "Weather-related agricultural risks",
-                    "Complete cessation of government price-support measures",
-                    "A collapse in India\u2019s export markets"
-                ],
-                "answer": "Weather-related agricultural risks",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 30,
-                "question": "Q19. The OECD\u2019s Interim Economic Outlook projected India\u2019s economic growth for FY 2026-27 at approximately:",
-                "options": [
-                    "5.5%",
-                    "6.3%",
-                    "7.1%",
-                    "8.5%"
-                ],
-                "answer": "7.1%",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 31,
-                "question": "Q18. PLA\u2019s bio-resorbable property, useful in biomedical applications such as surgical sutures, arises because inside the human body it:",
-                "options": [
-                    "Remains chemically inert and is never broken down",
-                    "Undergoes hydrolysis and breaks down into lactic acid, a naturally occurring metabolic product",
-                    "Triggers an immune rejection response",
-                    "Converts into a toxic by-product requiring surgical removal"
-                ],
-                "answer": "Undergoes hydrolysis and breaks down into lactic acid, a naturally occurring metabolic product",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 32,
-                "question": "Q17. With reference to PLA\u2019s properties, which of the following statements is correct?",
-                "options": [
-                    "PLA has higher thermal resistance than PET and can withstand very high temperatures",
-                    "PLA possesses high mechanical strength and optical clarity but softens above approximately 55-60\u00b0C",
-                    "PLA is entirely petroleum-derived, like conventional plastics",
-                    "PLA cannot be used in any biomedical application"
-                ],
-                "answer": "PLA possesses high mechanical strength and optical clarity but softens above approximately 55-60\u00b0C",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 33,
-                "question": "Q16. Polylactic Acid (PLA), whose commercial use was recently launched under the BioE3 framework, is manufactured using renewable organic resources such as corn starch, tapioca and sugarcane, through which sequence of processes?",
-                "options": [
-                    "Biomass \u2192 Sugars \u2192 Lactic Acid \u2192 Polymerisation \u2192 PLA",
-                    "Biomass \u2192 Polymerisation \u2192 Sugars \u2192 Lactic Acid \u2192 PLA",
-                    "Biomass \u2192 Lactic Acid \u2192 Polymerisation \u2192 Sugars \u2192 PLA",
-                    "Biomass \u2192 PLA directly, without intermediate steps"
-                ],
-                "answer": "Biomass \u2192 Sugars \u2192 Lactic Acid \u2192 Polymerisation \u2192 PLA",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 34,
-                "question": "Q15. Despite the achievements of Make in India, which of the following persisting bottlenecks has been highlighted?",
-                "options": [
-                    "Manufacturing\u2019s share of GDP has already crossed the 25% target",
-                    "Manufacturing continues to account for around 16-17% of GDP, considerably below the 25% target",
-                    "Manufacturing employment has more than doubled since 2016-17",
-                    "India\u2019s gross R&D expenditure already exceeds 2% of GDP"
-                ],
-                "answer": "Manufacturing continues to account for around 16-17% of GDP, considerably below the 25% target",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 35,
-                "question": "Q10. Which of the following is cited as a key advantage of Canal-Top Photovoltaics?",
-                "options": [
-                    "Significantly lower installation costs compared with ground-mounted solar plants",
-                    "Minimal additional land requirement and reduced water evaporation from the canal",
-                    "Elimination of the need for grid-connection infrastructure",
-                    "Complete immunity from structural maintenance requirements"
-                ],
-                "answer": "Minimal additional land requirement and reduced water evaporation from the canal",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 36,
                 "question": "Q22. Pandit Deendayal Upadhyaya\u2019s principal philosophical contribution, \u2018Integral Humanism\u2019 (Ekatma Manavavad), emphasised the balanced development of which four dimensions of human existence?",
                 "options": [
                     "Body, Mind, Intellect and Soul",
@@ -71937,7 +71846,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 37,
+                "id": 30,
                 "question": "Q12. The Make in India initiative, which completed 12 years of implementation, was launched in which year and is spearheaded by which department?",
                 "options": [
                     "2014; Department for Promotion of Industry and Internal Trade (DPIIT)",
@@ -71950,7 +71859,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 38,
+                "id": 31,
                 "question": "Q11. A key roadblock associated with CTPV projects, as compared with large contiguous solar parks, relates to:",
                 "options": [
                     "Excessive land acquisition requirements",
@@ -71963,7 +71872,33 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 39,
+                "id": 32,
+                "question": "Q13. Among the four pillars of Make in India, \u2018New Mindset\u2019 primarily refers to:",
+                "options": [
+                    "Simplifying regulatory procedures to improve Ease of Doing Business",
+                    "Reorienting government\u2019s role from a regulator towards an active facilitator of investment and industrial growth",
+                    "Building new industrial corridors and manufacturing ecosystems",
+                    "Liberalising FDI norms in new sectors"
+                ],
+                "answer": "Reorienting government\u2019s role from a regulator towards an active facilitator of investment and industrial growth",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 33,
+                "question": "Q10. Which of the following is cited as a key advantage of Canal-Top Photovoltaics?",
+                "options": [
+                    "Significantly lower installation costs compared with ground-mounted solar plants",
+                    "Minimal additional land requirement and reduced water evaporation from the canal",
+                    "Elimination of the need for grid-connection infrastructure",
+                    "Complete immunity from structural maintenance requirements"
+                ],
+                "answer": "Minimal additional land requirement and reduced water evaporation from the canal",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 34,
                 "question": "Q14. As per data cited on the achievements of Make in India, cumulative FDI inflows increased by approximately what percentage over the preceding twelve years, reaching around $843 billion?",
                 "options": [
                     "69%",
@@ -71976,15 +71911,80 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 40,
-                "question": "Q13. Among the four pillars of Make in India, \u2018New Mindset\u2019 primarily refers to:",
+                "id": 35,
+                "question": "Q16. Polylactic Acid (PLA), whose commercial use was recently launched under the BioE3 framework, is manufactured using renewable organic resources such as corn starch, tapioca and sugarcane, through which sequence of processes?",
                 "options": [
-                    "Simplifying regulatory procedures to improve Ease of Doing Business",
-                    "Reorienting government\u2019s role from a regulator towards an active facilitator of investment and industrial growth",
-                    "Building new industrial corridors and manufacturing ecosystems",
-                    "Liberalising FDI norms in new sectors"
+                    "Biomass \u2192 Sugars \u2192 Lactic Acid \u2192 Polymerisation \u2192 PLA",
+                    "Biomass \u2192 Polymerisation \u2192 Sugars \u2192 Lactic Acid \u2192 PLA",
+                    "Biomass \u2192 Lactic Acid \u2192 Polymerisation \u2192 Sugars \u2192 PLA",
+                    "Biomass \u2192 PLA directly, without intermediate steps"
                 ],
-                "answer": "Reorienting government\u2019s role from a regulator towards an active facilitator of investment and industrial growth",
+                "answer": "Biomass \u2192 Sugars \u2192 Lactic Acid \u2192 Polymerisation \u2192 PLA",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 36,
+                "question": "Q20. As per the OECD\u2019s assessment, India\u2019s growth momentum is expected to moderate towards late 2026 primarily due to risks including persistent inflation and:",
+                "options": [
+                    "A sharp decline in domestic consumption",
+                    "Weather-related agricultural risks",
+                    "Complete cessation of government price-support measures",
+                    "A collapse in India\u2019s export markets"
+                ],
+                "answer": "Weather-related agricultural risks",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 37,
+                "question": "Q19. The OECD\u2019s Interim Economic Outlook projected India\u2019s economic growth for FY 2026-27 at approximately:",
+                "options": [
+                    "5.5%",
+                    "6.3%",
+                    "7.1%",
+                    "8.5%"
+                ],
+                "answer": "7.1%",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 38,
+                "question": "Q18. PLA\u2019s bio-resorbable property, useful in biomedical applications such as surgical sutures, arises because inside the human body it:",
+                "options": [
+                    "Remains chemically inert and is never broken down",
+                    "Undergoes hydrolysis and breaks down into lactic acid, a naturally occurring metabolic product",
+                    "Triggers an immune rejection response",
+                    "Converts into a toxic by-product requiring surgical removal"
+                ],
+                "answer": "Undergoes hydrolysis and breaks down into lactic acid, a naturally occurring metabolic product",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 39,
+                "question": "Q15. Despite the achievements of Make in India, which of the following persisting bottlenecks has been highlighted?",
+                "options": [
+                    "Manufacturing\u2019s share of GDP has already crossed the 25% target",
+                    "Manufacturing continues to account for around 16-17% of GDP, considerably below the 25% target",
+                    "Manufacturing employment has more than doubled since 2016-17",
+                    "India\u2019s gross R&D expenditure already exceeds 2% of GDP"
+                ],
+                "answer": "Manufacturing continues to account for around 16-17% of GDP, considerably below the 25% target",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 40,
+                "question": "Q17. With reference to PLA\u2019s properties, which of the following statements is correct?",
+                "options": [
+                    "PLA has higher thermal resistance than PET and can withstand very high temperatures",
+                    "PLA possesses high mechanical strength and optical clarity but softens above approximately 55-60\u00b0C",
+                    "PLA is entirely petroleum-derived, like conventional plastics",
+                    "PLA cannot be used in any biomedical application"
+                ],
+                "answer": "PLA possesses high mechanical strength and optical clarity but softens above approximately 55-60\u00b0C",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             }
@@ -72034,19 +72034,6 @@
             },
             {
                 "id": 4,
-                "question": "Which city was officially announced as the host for the 2032 UCI Road World Championships?",
-                "options": [
-                    "Bengaluru",
-                    "Pune",
-                    "Hyderabad",
-                    "Ahmedabad"
-                ],
-                "answer": "Pune",
-                "explanation": "Pune was officially announced as the host for the 2032 UCI Road World Championships on September 24, 2026, marking the first time the prestigious global cycling event will be held in India. The decision was finalised during the UCI Congress in Montreal, Canada. Pune won the final bidding round against Groningen/Drenthe of the Netherlands after Colombia and Mexico were eliminated. The bid was jointly submitted by the Government of Maharashtra and the Cycling Federation of India, with support from the Government of India. Proposed venues include Balewadi Stadium and the Pune University circuit. The championship will also support opportunities for Indian officials, coaches, and athletes.",
-                "category": "State"
-            },
-            {
-                "id": 5,
                 "question": "Which state is the Adani Group planning to invest \u20b91 lakh crore in by 2035?",
                 "options": [
                     "West Bengal",
@@ -72056,6 +72043,19 @@
                 ],
                 "answer": "West Bengal",
                 "explanation": "West Bengal is the state where the Adani Group has announced an investment roadmap of \u20b91 lakh crore by 2035. The planned investment covers ports, logistics, power generation and transmission, roads, green cement, and hyperscale data centres. A major component is the Adani Arogya Mandir in New Town, Kolkata, featuring a 2,000-bed multi-speciality hospital and medical college at a cost of over \u20b94,000 crore. The group also signed MoUs with the West Bengal government for restoration of the historic Writers' Building and promotion of Kolkata\u2019s Durga Puja ecosystem and revitalisation of Kumartuli Ghat.",
+                "category": "State"
+            },
+            {
+                "id": 5,
+                "question": "Which city was officially announced as the host for the 2032 UCI Road World Championships?",
+                "options": [
+                    "Bengaluru",
+                    "Pune",
+                    "Hyderabad",
+                    "Ahmedabad"
+                ],
+                "answer": "Pune",
+                "explanation": "Pune was officially announced as the host for the 2032 UCI Road World Championships on September 24, 2026, marking the first time the prestigious global cycling event will be held in India. The decision was finalised during the UCI Congress in Montreal, Canada. Pune won the final bidding round against Groningen/Drenthe of the Netherlands after Colombia and Mexico were eliminated. The bid was jointly submitted by the Government of Maharashtra and the Cycling Federation of India, with support from the Government of India. Proposed venues include Balewadi Stadium and the Pune University circuit. The championship will also support opportunities for Indian officials, coaches, and athletes.",
                 "category": "State"
             },
             {
@@ -80126,14 +80126,14 @@
             },
             {
                 "id": 18,
-                "question": "Q14. GSAT-7C is a military communication satellite designed for the:",
+                "question": "Q15. Varunastra\u2019s guidance uses acoustic homing, wire guidance and navigation incorporating:",
                 "options": [
-                    "Indian Army",
-                    "Indian Navy",
-                    "Indian Air Force",
-                    "Coast Guard"
+                    "Only GPS",
+                    "GNSS/NavIC",
+                    "Only inertial sensors",
+                    "Radar altimeters only"
                 ],
-                "answer": "Indian Air Force",
+                "answer": "GNSS/NavIC",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -80282,14 +80282,14 @@
             },
             {
                 "id": 30,
-                "question": "Q15. Varunastra\u2019s guidance uses acoustic homing, wire guidance and navigation incorporating:",
+                "question": "Q14. GSAT-7C is a military communication satellite designed for the:",
                 "options": [
-                    "Only GPS",
-                    "GNSS/NavIC",
-                    "Only inertial sensors",
-                    "Radar altimeters only"
+                    "Indian Army",
+                    "Indian Navy",
+                    "Indian Air Force",
+                    "Coast Guard"
                 ],
-                "answer": "GNSS/NavIC",
+                "answer": "Indian Air Force",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -88179,14 +88179,14 @@
             },
             {
                 "id": 21,
-                "question": "Q7. India now has how many entries in the MoW Asia-Pacific Regional Register?",
+                "question": "Q8. The Rajatarangini was composed by Kalhana around which period?",
                 "options": [
-                    "Three",
-                    "Four",
-                    "Six",
-                    "Eight"
+                    "1148\u20131150 CE",
+                    "800\u2013850 CE",
+                    "1526\u20131530 CE",
+                    "300\u2013350 CE"
                 ],
-                "answer": "Six",
+                "answer": "1148\u20131150 CE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -88296,14 +88296,14 @@
             },
             {
                 "id": 30,
-                "question": "Q8. The Rajatarangini was composed by Kalhana around which period?",
+                "question": "Q7. India now has how many entries in the MoW Asia-Pacific Regional Register?",
                 "options": [
-                    "1148\u20131150 CE",
-                    "800\u2013850 CE",
-                    "1526\u20131530 CE",
-                    "300\u2013350 CE"
+                    "Three",
+                    "Four",
+                    "Six",
+                    "Eight"
                 ],
-                "answer": "1148\u20131150 CE",
+                "answer": "Six",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -100258,19 +100258,6 @@
             },
             {
                 "id": 32,
-                "question": "Which country announced a ban preventing children under the age of 16 from holding accounts on major social media platforms from May 2027?",
-                "options": [
-                    "United Kingdom",
-                    "Australia",
-                    "Canada",
-                    "New Zealand"
-                ],
-                "answer": "United Kingdom",
-                "explanation": "The United Kingdom announced restrictions prohibiting children under the age of 16 from holding accounts on major social media platforms from 26 May 2027. The measures aim to protect children from harmful online content, online predators, excessive screen time and addictive platform features. Platforms such as Instagram, TikTok, YouTube, Facebook and Snapchat are expected to come under these restrictions. Technology companies will be responsible for verifying users' ages and restricting access to younger children. Ofcom, the UK's communications regulator, will oversee enforcement. Companies failing to comply may face penalties of up to \u00a318 million or 10% of qualifying worldwide revenue, whichever is greater.",
-                "category": "International"
-            },
-            {
-                "id": 33,
                 "question": "Q27. A small surviving population of which cheetah subspecies exists in Iran?",
                 "options": [
                     "Asiatic cheetah",
@@ -100279,6 +100266,19 @@
                     "Southern cheetah"
                 ],
                 "answer": "Asiatic cheetah",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 33,
+                "question": "Q26. The cheetah\u2019s IUCN Red List status is:",
+                "options": [
+                    "Vulnerable",
+                    "Endangered",
+                    "Critically Endangered",
+                    "Least Concern"
+                ],
+                "answer": "Vulnerable",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -100297,19 +100297,6 @@
             },
             {
                 "id": 35,
-                "question": "Q25. International Cheetah Day is observed on:",
-                "options": [
-                    "4 December",
-                    "10 December",
-                    "1 December",
-                    "12 December"
-                ],
-                "answer": "4 December",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 36,
                 "question": "Q24. The Manama Declaration on Freedom of Navigation was issued by:",
                 "options": [
                     "Bahrain and Greece",
@@ -100322,7 +100309,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 37,
+                "id": 36,
                 "question": "Q23. India joined the UN Group of Friends for Freedom of Navigation as:",
                 "options": [
                     "A core member",
@@ -100335,7 +100322,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 38,
+                "id": 37,
                 "question": "Q22. UNCTAD\u2019s apex decision-making body, the UNCTAD Conference, convenes every:",
                 "options": [
                     "Two years",
@@ -100348,7 +100335,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 39,
+                "id": 38,
                 "question": "Q21. India\u2019s goods exports rose by 9% and goods imports increased by:",
                 "options": [
                     "3%",
@@ -100361,17 +100348,30 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 40,
-                "question": "Q26. The cheetah\u2019s IUCN Red List status is:",
+                "id": 39,
+                "question": "Q25. International Cheetah Day is observed on:",
                 "options": [
-                    "Vulnerable",
-                    "Endangered",
-                    "Critically Endangered",
-                    "Least Concern"
+                    "4 December",
+                    "10 December",
+                    "1 December",
+                    "12 December"
                 ],
-                "answer": "Vulnerable",
+                "answer": "4 December",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
+            },
+            {
+                "id": 40,
+                "question": "Which country announced a ban preventing children under the age of 16 from holding accounts on major social media platforms from May 2027?",
+                "options": [
+                    "United Kingdom",
+                    "Australia",
+                    "Canada",
+                    "New Zealand"
+                ],
+                "answer": "United Kingdom",
+                "explanation": "The United Kingdom announced restrictions prohibiting children under the age of 16 from holding accounts on major social media platforms from 26 May 2027. The measures aim to protect children from harmful online content, online predators, excessive screen time and addictive platform features. Platforms such as Instagram, TikTok, YouTube, Facebook and Snapchat are expected to come under these restrictions. Technology companies will be responsible for verifying users' ages and restricting access to younger children. Ofcom, the UK's communications regulator, will oversee enforcement. Companies failing to comply may face penalties of up to \u00a318 million or 10% of qualifying worldwide revenue, whichever is greater.",
+                "category": "International"
             }
         ]
     },
@@ -100380,6 +100380,19 @@
         "questions": [
             {
                 "id": 1,
+                "question": "Q22. Registration under Swasthya Sangam remains valid for:",
+                "options": [
+                    "One year",
+                    "Three years",
+                    "Five years",
+                    "Ten years"
+                ],
+                "answer": "Five years",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 2,
                 "question": "Q18. The National Floor Level Minimum Wage (NFLMW) has remained at how much per day since 2017?",
                 "options": [
                     "\u20b976",
@@ -100392,7 +100405,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 2,
+                "id": 3,
                 "question": "Q19. Monopsony refers to a market in which:",
                 "options": [
                     "A dominant buyer of labour can influence wages",
@@ -100405,7 +100418,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 3,
+                "id": 4,
                 "question": "Q20. The share of regular salaried workers declined from 22.9% in 2019\u201320 to:",
                 "options": [
                     "19.7%",
@@ -100418,7 +100431,7 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 4,
+                "id": 5,
                 "question": "Q21. Swasthya Sangam is a unified digital registration platform aligned with which mission?",
                 "options": [
                     "Ayushman Bharat Digital Mission",
@@ -100427,19 +100440,6 @@
                     "Poshan Abhiyaan"
                 ],
                 "answer": "Ayushman Bharat Digital Mission",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 5,
-                "question": "Q22. Registration under Swasthya Sangam remains valid for:",
-                "options": [
-                    "One year",
-                    "Three years",
-                    "Five years",
-                    "Ten years"
-                ],
-                "answer": "Five years",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -102654,14 +102654,14 @@
             },
             {
                 "id": 8,
-                "question": "Q7. The India\u2013Canada bilateral trade target by 2030 is:",
+                "question": "Q8. The Canada\u2013India Virtual Centre of Excellence on CCUS was established by PTRC and:",
                 "options": [
-                    "CAD 700 million",
-                    "CAD 70 billion",
-                    "CAD 700 billion",
-                    "CAD 7 billion"
+                    "IISc Bengaluru",
+                    "IIT Madras",
+                    "IIT Bombay",
+                    "ONGC"
                 ],
-                "answer": "CAD 70 billion",
+                "answer": "IIT Bombay",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -102940,14 +102940,14 @@
             },
             {
                 "id": 30,
-                "question": "Q8. The Canada\u2013India Virtual Centre of Excellence on CCUS was established by PTRC and:",
+                "question": "Q7. The India\u2013Canada bilateral trade target by 2030 is:",
                 "options": [
-                    "IISc Bengaluru",
-                    "IIT Madras",
-                    "IIT Bombay",
-                    "ONGC"
+                    "CAD 700 million",
+                    "CAD 70 billion",
+                    "CAD 700 billion",
+                    "CAD 7 billion"
                 ],
-                "answer": "IIT Bombay",
+                "answer": "CAD 70 billion",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -102966,110 +102966,6 @@
             },
             {
                 "id": 32,
-                "question": "Which state became the fifth state in India to pass Uniform Civil Code (UCC) legislation in December 2026?",
-                "options": [
-                    "Gujarat",
-                    "Rajasthan",
-                    "Assam",
-                    "Madhya Pradesh"
-                ],
-                "answer": "Rajasthan",
-                "explanation": "Rajasthan became the fifth state in India to pass Uniform Civil Code (UCC) legislation after its Legislative Assembly passed the Rajasthan UCC Bill, 2026, on December 14, 2026. The Bill proposes a common legal framework covering marriage, divorce, inheritance, succession, maintenance and live-in relationships. It aims to provide uniform legal provisions across communities, with exemptions for Scheduled Tribes and certain constitutionally protected customary rights. The four states that passed UCC legislation before Rajasthan are Uttarakhand, Gujarat, Assam and Madhya Pradesh. However, the Bill is not yet in force, as it requires Presidential assent and a government commencement notification.",
-                "category": "Defence"
-            },
-            {
-                "id": 33,
-                "question": "Which country won its maiden FIFA U-17 World Cup title in 2026 after defeating Spain in the final?",
-                "options": [
-                    "Italy",
-                    "France",
-                    "Germany",
-                    "Portugal"
-                ],
-                "answer": "Italy",
-                "explanation": "Italy won its maiden FIFA U-17 World Cup title by defeating Spain 3\u20131 in the 2026 final held at Ahmad Bin Ali Stadium in Qatar on December 13, 2026. Jacopo Landi opened the scoring for Italy, while Diego Perillo and substitute Tommaso Casagrande added the other goals. Spain finished as the runner-up. This victory marked a historic achievement for Italy, completing a memorable year in which the team also won the UEFA U-17 European Championship. Daniele Franceschini was the head coach of the victorious Italian team.",
-                "category": "Defence"
-            },
-            {
-                "id": 34,
-                "question": "Who won the Ramnath Goenka Excellence in Journalism Award in the Hindi print category for exposing billing fraud under the Rajasthan Government Health Scheme (RGHS)?",
-                "options": [
-                    "Ravish Kumar",
-                    "Saurabh Dwivedi",
-                    "Awadhesh Akodia",
-                    "Punya Prasun Bajpai"
-                ],
-                "answer": "Awadhesh Akodia",
-                "explanation": "Awadhesh Akodia, an investigative journalist and Special Correspondent with Dainik Bhaskar, won the Ramnath Goenka Excellence in Journalism Award in the Hindi print category. He was recognised for his investigative reporting that exposed alleged billing fraud under the Rajasthan Government Health Scheme (RGHS). His investigation uncovered irregularities involving private hospitals, pharmacies and government officials, including unnecessary hospital admissions and treatments to inflate medical claims. The award was presented at the 21st Ramnath Goenka Excellence in Journalism Awards ceremony held in New Delhi on December 14, 2026. Following the investigation, the Rajasthan government reportedly removed 119 hospitals and medical stores from the RGHS panel.",
-                "category": "Defence"
-            },
-            {
-                "id": 35,
-                "question": "Which country jointly launched the Group of Friends for Digital Public Infrastructure (DPI) along with India at the United Nations in December 2026?",
-                "options": [
-                    "Kenya",
-                    "Uganda",
-                    "Rwanda",
-                    "Tanzania"
-                ],
-                "answer": "Tanzania",
-                "explanation": "India and Tanzania jointly launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations on December 14, 2026. The initiative aims to promote international cooperation, digital inclusion and improved public service delivery. The group will provide a platform for participating countries to exchange national experiences, share knowledge and develop practical cooperation in digital public services. India's Permanent Representative to the UN, P. Harish, highlighted India's achievements in digital identity, real-time payments, financial inclusion and direct benefit transfers. The initiative builds on the digital infrastructure framework promoted during India's G20 Presidency in 2023.",
-                "category": "Defence"
-            },
-            {
-                "id": 36,
-                "question": "Which country has announced the substantial conclusion of negotiations with India on an Interim Bilateral Trade Agreement?",
-                "options": [
-                    "United States",
-                    "United Kingdom",
-                    "Australia",
-                    "Canada"
-                ],
-                "answer": "United States",
-                "explanation": "The United States has announced the substantial conclusion of negotiations with India on an Interim Bilateral Trade Agreement. The framework aims to strengthen bilateral economic cooperation and expand opportunities for Indian businesses, farmers, entrepreneurs and skilled workers. It also seeks to increase bilateral trade to USD 500 billion by 2030. The proposed agreement covers several sectors, including agriculture, textiles, pharmaceuticals, manufacturing, technology and digital services. India also intends to purchase USD 500 billion worth of US products over five years, subject to certain conditions. The agreement will take effect only after signing the final text and completing domestic legal procedures in both countries.",
-                "category": "Defence"
-            },
-            {
-                "id": 37,
-                "question": "Who was elected to the Executive Committee of the International Shooting Sport Federation (ISSF) during its General Assembly held in Rome, Italy, in December 2026?",
-                "options": [
-                    "Pawankumar Singh",
-                    "Manu Bhaker",
-                    "Kalikesh Narayan Singh Deo",
-                    "Abhinav Bindra"
-                ],
-                "answer": "Kalikesh Narayan Singh Deo",
-                "explanation": "Kalikesh Narayan Singh Deo, President of the National Rifle Association of India (NRAI), was elected to the Executive Committee of the International Shooting Sport Federation (ISSF) on December 14, 2026, during the ISSF General Assembly held in Rome, Italy. He secured 42.75% of the votes and was among five candidates elected to the committee. In another important development, NRAI Secretary General Pawankumar Singh was elected unopposed as Chairperson of the ISSF Judges Committee. These appointments strengthened India's representation in international shooting administration and provided opportunities to contribute to the sport's global governance and development.",
-                "category": "Defence"
-            },
-            {
-                "id": 38,
-                "question": "Who set a new Asian record in the 24-hour ultrarunning event by covering 290.819 kilometres at the 2026 Soochow University International Ultra Marathon in Taipei?",
-                "options": [
-                    "Hidekazu Tanaka",
-                    "Ryotaro Kamoshida",
-                    "Neeraj Chopra",
-                    "Amar Singh Devanda"
-                ],
-                "answer": "Amar Singh Devanda",
-                "explanation": "Amar Singh Devanda, an Indian ultrarunner, established a new Asian record in the 24-hour ultrarunning event by covering 290.819 kilometres at the 2026 Soochow University International Ultra Marathon in Taipei, Taiwan. The race concluded on December 6, 2026, and Devanda also won the men's competition, setting a new event record. He surpassed the previous Asian record of 285.366 km, which had stood since 2014, and improved his own Indian national record of 282.881 km. He became the first Asian athlete to cover more than 290 kilometres in a 24-hour race.",
-                "category": "Defence"
-            },
-            {
-                "id": 39,
-                "question": "In which city was India's first National Services Sector Conclave organised by NITI Aayog and the Government of Gujarat on December 4, 2026?",
-                "options": [
-                    "Gandhinagar",
-                    "Ahmedabad",
-                    "Mumbai",
-                    "New Delhi"
-                ],
-                "answer": "Ahmedabad",
-                "explanation": "India's first National Services Sector Conclave was organised on December 4, 2026, by NITI Aayog and the Government of Gujarat at the Entrepreneurship Development Institute of India (EDII). The conclave was held in Ahmedabad, Gujarat, under the theme \u201cServices Surplus to Services Leadership: Talent, Technology and Trade.\u201d It brought together representatives from governments, industries, academic institutions and skilling organisations to discuss strategies for strengthening India's services sector. Four major sessions focused on women's workforce participation, state policies, technology adoption, employment and tourism. The discussions aimed to develop policy recommendations supporting services-led economic growth and the vision of Viksit Bharat@2047.",
-                "category": "Defence"
-            },
-            {
-                "id": 40,
                 "question": "In which city was India's first commercial-scale sintered rare-earth permanent magnet manufacturing plant inaugurated on December 14, 2026?",
                 "options": [
                     "Hyderabad",
@@ -103082,7 +102978,46 @@
                 "category": "Defence"
             },
             {
-                "id": 41,
+                "id": 33,
+                "question": "In which city was India's first National Services Sector Conclave organised by NITI Aayog and the Government of Gujarat on December 4, 2026?",
+                "options": [
+                    "Gandhinagar",
+                    "Ahmedabad",
+                    "Mumbai",
+                    "New Delhi"
+                ],
+                "answer": "Ahmedabad",
+                "explanation": "India's first National Services Sector Conclave was organised on December 4, 2026, by NITI Aayog and the Government of Gujarat at the Entrepreneurship Development Institute of India (EDII). The conclave was held in Ahmedabad, Gujarat, under the theme \u201cServices Surplus to Services Leadership: Talent, Technology and Trade.\u201d It brought together representatives from governments, industries, academic institutions and skilling organisations to discuss strategies for strengthening India's services sector. Four major sessions focused on women's workforce participation, state policies, technology adoption, employment and tourism. The discussions aimed to develop policy recommendations supporting services-led economic growth and the vision of Viksit Bharat@2047.",
+                "category": "Defence"
+            },
+            {
+                "id": 34,
+                "question": "Who set a new Asian record in the 24-hour ultrarunning event by covering 290.819 kilometres at the 2026 Soochow University International Ultra Marathon in Taipei?",
+                "options": [
+                    "Hidekazu Tanaka",
+                    "Ryotaro Kamoshida",
+                    "Neeraj Chopra",
+                    "Amar Singh Devanda"
+                ],
+                "answer": "Amar Singh Devanda",
+                "explanation": "Amar Singh Devanda, an Indian ultrarunner, established a new Asian record in the 24-hour ultrarunning event by covering 290.819 kilometres at the 2026 Soochow University International Ultra Marathon in Taipei, Taiwan. The race concluded on December 6, 2026, and Devanda also won the men's competition, setting a new event record. He surpassed the previous Asian record of 285.366 km, which had stood since 2014, and improved his own Indian national record of 282.881 km. He became the first Asian athlete to cover more than 290 kilometres in a 24-hour race.",
+                "category": "Defence"
+            },
+            {
+                "id": 35,
+                "question": "Who was elected to the Executive Committee of the International Shooting Sport Federation (ISSF) during its General Assembly held in Rome, Italy, in December 2026?",
+                "options": [
+                    "Pawankumar Singh",
+                    "Manu Bhaker",
+                    "Kalikesh Narayan Singh Deo",
+                    "Abhinav Bindra"
+                ],
+                "answer": "Kalikesh Narayan Singh Deo",
+                "explanation": "Kalikesh Narayan Singh Deo, President of the National Rifle Association of India (NRAI), was elected to the Executive Committee of the International Shooting Sport Federation (ISSF) on December 14, 2026, during the ISSF General Assembly held in Rome, Italy. He secured 42.75% of the votes and was among five candidates elected to the committee. In another important development, NRAI Secretary General Pawankumar Singh was elected unopposed as Chairperson of the ISSF Judges Committee. These appointments strengthened India's representation in international shooting administration and provided opportunities to contribute to the sport's global governance and development.",
+                "category": "Defence"
+            },
+            {
+                "id": 36,
                 "question": "Which Indian Navy vessel features a crest inspired by a conch shell found around Amini Island in Lakshadweep?",
                 "options": [
                     "INS Arnala",
@@ -103093,6 +103028,71 @@
                 "answer": "INS Amini",
                 "explanation": "INS Amini is an indigenous Anti-Submarine Warfare Shallow Water Craft (ASW SWC) of the Indian Navy. Its crest is inspired by a conch shell found around Amini Island in Lakshadweep, symbolising communication, unity, strength, resilience and operational readiness. The vessel was designed and built by Garden Reach Shipbuilders and Engineers (GRSE), Kolkata, and delivered to the Indian Navy on November 5, 2026. It is equipped with lightweight torpedoes, indigenous rocket launchers and sonars for detecting underwater threats and supporting coastal surveillance. The vessel was scheduled for commissioning on December 18, 2026, and has over 80% indigenous content.",
                 "category": "Defence"
+            },
+            {
+                "id": 37,
+                "question": "Which country jointly launched the Group of Friends for Digital Public Infrastructure (DPI) along with India at the United Nations in December 2026?",
+                "options": [
+                    "Kenya",
+                    "Uganda",
+                    "Rwanda",
+                    "Tanzania"
+                ],
+                "answer": "Tanzania",
+                "explanation": "India and Tanzania jointly launched the Group of Friends for Digital Public Infrastructure (DPI) at the United Nations on December 14, 2026. The initiative aims to promote international cooperation, digital inclusion and improved public service delivery. The group will provide a platform for participating countries to exchange national experiences, share knowledge and develop practical cooperation in digital public services. India's Permanent Representative to the UN, P. Harish, highlighted India's achievements in digital identity, real-time payments, financial inclusion and direct benefit transfers. The initiative builds on the digital infrastructure framework promoted during India's G20 Presidency in 2023.",
+                "category": "Defence"
+            },
+            {
+                "id": 38,
+                "question": "Who won the Ramnath Goenka Excellence in Journalism Award in the Hindi print category for exposing billing fraud under the Rajasthan Government Health Scheme (RGHS)?",
+                "options": [
+                    "Ravish Kumar",
+                    "Saurabh Dwivedi",
+                    "Awadhesh Akodia",
+                    "Punya Prasun Bajpai"
+                ],
+                "answer": "Awadhesh Akodia",
+                "explanation": "Awadhesh Akodia, an investigative journalist and Special Correspondent with Dainik Bhaskar, won the Ramnath Goenka Excellence in Journalism Award in the Hindi print category. He was recognised for his investigative reporting that exposed alleged billing fraud under the Rajasthan Government Health Scheme (RGHS). His investigation uncovered irregularities involving private hospitals, pharmacies and government officials, including unnecessary hospital admissions and treatments to inflate medical claims. The award was presented at the 21st Ramnath Goenka Excellence in Journalism Awards ceremony held in New Delhi on December 14, 2026. Following the investigation, the Rajasthan government reportedly removed 119 hospitals and medical stores from the RGHS panel.",
+                "category": "Defence"
+            },
+            {
+                "id": 39,
+                "question": "Which country won its maiden FIFA U-17 World Cup title in 2026 after defeating Spain in the final?",
+                "options": [
+                    "Italy",
+                    "France",
+                    "Germany",
+                    "Portugal"
+                ],
+                "answer": "Italy",
+                "explanation": "Italy won its maiden FIFA U-17 World Cup title by defeating Spain 3\u20131 in the 2026 final held at Ahmad Bin Ali Stadium in Qatar on December 13, 2026. Jacopo Landi opened the scoring for Italy, while Diego Perillo and substitute Tommaso Casagrande added the other goals. Spain finished as the runner-up. This victory marked a historic achievement for Italy, completing a memorable year in which the team also won the UEFA U-17 European Championship. Daniele Franceschini was the head coach of the victorious Italian team.",
+                "category": "Defence"
+            },
+            {
+                "id": 40,
+                "question": "Which country has announced the substantial conclusion of negotiations with India on an Interim Bilateral Trade Agreement?",
+                "options": [
+                    "United States",
+                    "United Kingdom",
+                    "Australia",
+                    "Canada"
+                ],
+                "answer": "United States",
+                "explanation": "The United States has announced the substantial conclusion of negotiations with India on an Interim Bilateral Trade Agreement. The framework aims to strengthen bilateral economic cooperation and expand opportunities for Indian businesses, farmers, entrepreneurs and skilled workers. It also seeks to increase bilateral trade to USD 500 billion by 2030. The proposed agreement covers several sectors, including agriculture, textiles, pharmaceuticals, manufacturing, technology and digital services. India also intends to purchase USD 500 billion worth of US products over five years, subject to certain conditions. The agreement will take effect only after signing the final text and completing domestic legal procedures in both countries.",
+                "category": "Defence"
+            },
+            {
+                "id": 41,
+                "question": "Which state became the fifth state in India to pass Uniform Civil Code (UCC) legislation in December 2026?",
+                "options": [
+                    "Gujarat",
+                    "Rajasthan",
+                    "Assam",
+                    "Madhya Pradesh"
+                ],
+                "answer": "Rajasthan",
+                "explanation": "Rajasthan became the fifth state in India to pass Uniform Civil Code (UCC) legislation after its Legislative Assembly passed the Rajasthan UCC Bill, 2026, on December 14, 2026. The Bill proposes a common legal framework covering marriage, divorce, inheritance, succession, maintenance and live-in relationships. It aims to provide uniform legal provisions across communities, with exemptions for Scheduled Tribes and certain constitutionally protected customary rights. The four states that passed UCC legislation before Rajasthan are Uttarakhand, Gujarat, Assam and Madhya Pradesh. However, the Bill is not yet in force, as it requires Presidential assent and a government commencement notification.",
+                "category": "Defence"
             }
         ]
     },
@@ -103101,110 +103101,19 @@
         "questions": [
             {
                 "id": 1,
-                "question": "Q9. The Prime Minister proposed how many initiatives at the G20 Leaders\u2019 Meeting in Miami for the Global South?",
+                "question": "Q17. The G20 comprises 19 countries and two regional organisations: the EU and the:",
                 "options": [
-                    "Seven",
-                    "Three",
-                    "Two",
-                    "Five"
-                ],
-                "answer": "Three",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 2,
-                "question": "Q18. The first G20 Leaders\u2019 Summit was held in 2008 in:",
-                "options": [
-                    "Seoul",
-                    "Pittsburgh",
-                    "London",
-                    "Washington, D.C"
-                ],
-                "answer": "Washington, D.C",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 3,
-                "question": "Q10. G20 DEEP stands for:",
-                "options": [
-                    "Development and Equity Exchange Programme",
-                    "Digital Economy and Employment Platform",
-                    "Deregulation Exchange for Enterprise and Prosperity",
-                    "Debt Easing for Emerging Powers"
-                ],
-                "answer": "Deregulation Exchange for Enterprise and Prosperity",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 4,
-                "question": "Q11. G20 FAIR primarily seeks to improve:",
-                "options": [
-                    "Transparency and fairness of international credit ratings",
-                    "Cross-border payments",
-                    "Food security",
-                    "Climate finance"
-                ],
-                "answer": "Transparency and fairness of international credit ratings",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 5,
-                "question": "Q12. G20 FAST aims to make cross-border remittances and payments:",
-                "options": [
-                    "Faster, cheaper and more secure",
-                    "Taxable",
-                    "Slower but safer",
-                    "Digital-only"
-                ],
-                "answer": "Faster, cheaper and more secure",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 6,
-                "question": "Q13. The term \u2018Global South\u2019 was coined in 1969 by:",
-                "options": [
-                    "Samuel Huntington",
-                    "Carl Oglesby",
-                    "Henry Kissinger",
-                    "Joseph Nye"
-                ],
-                "answer": "Carl Oglesby",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 7,
-                "question": "Q14. India facilitated the inclusion of which group as a permanent G20 member during its 2023 Presidency?",
-                "options": [
-                    "BRICS",
-                    "ASEAN",
-                    "SAARC",
-                    "African Union"
+                    "African Union",
+                    "OPEC",
+                    "NATO",
+                    "ASEAN"
                 ],
                 "answer": "African Union",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 8,
-                "question": "Q15. Vaccine Maitri supplied vaccines to how many countries, per the figures provided?",
-                "options": [
-                    "99 countries",
-                    "199 countries",
-                    "19 countries",
-                    "29 countries"
-                ],
-                "answer": "99 countries",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 9,
+                "id": 2,
                 "question": "Q16. DAKSHIN is a proposed:",
                 "options": [
                     "Global-South Centre of Excellence",
@@ -103217,15 +103126,106 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 10,
-                "question": "Q17. The G20 comprises 19 countries and two regional organisations: the EU and the:",
+                "id": 3,
+                "question": "Q15. Vaccine Maitri supplied vaccines to how many countries, per the figures provided?",
                 "options": [
-                    "African Union",
-                    "OPEC",
-                    "NATO",
-                    "ASEAN"
+                    "99 countries",
+                    "199 countries",
+                    "19 countries",
+                    "29 countries"
+                ],
+                "answer": "99 countries",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 4,
+                "question": "Q14. India facilitated the inclusion of which group as a permanent G20 member during its 2023 Presidency?",
+                "options": [
+                    "BRICS",
+                    "ASEAN",
+                    "SAARC",
+                    "African Union"
                 ],
                 "answer": "African Union",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 5,
+                "question": "Q10. G20 DEEP stands for:",
+                "options": [
+                    "Development and Equity Exchange Programme",
+                    "Digital Economy and Employment Platform",
+                    "Deregulation Exchange for Enterprise and Prosperity",
+                    "Debt Easing for Emerging Powers"
+                ],
+                "answer": "Deregulation Exchange for Enterprise and Prosperity",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 6,
+                "question": "Q12. G20 FAST aims to make cross-border remittances and payments:",
+                "options": [
+                    "Faster, cheaper and more secure",
+                    "Taxable",
+                    "Slower but safer",
+                    "Digital-only"
+                ],
+                "answer": "Faster, cheaper and more secure",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 7,
+                "question": "Q11. G20 FAIR primarily seeks to improve:",
+                "options": [
+                    "Transparency and fairness of international credit ratings",
+                    "Cross-border payments",
+                    "Food security",
+                    "Climate finance"
+                ],
+                "answer": "Transparency and fairness of international credit ratings",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 8,
+                "question": "Q18. The first G20 Leaders\u2019 Summit was held in 2008 in:",
+                "options": [
+                    "Seoul",
+                    "Pittsburgh",
+                    "London",
+                    "Washington, D.C"
+                ],
+                "answer": "Washington, D.C",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 9,
+                "question": "Q9. The Prime Minister proposed how many initiatives at the G20 Leaders\u2019 Meeting in Miami for the Global South?",
+                "options": [
+                    "Seven",
+                    "Three",
+                    "Two",
+                    "Five"
+                ],
+                "answer": "Three",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 10,
+                "question": "Q13. The term \u2018Global South\u2019 was coined in 1969 by:",
+                "options": [
+                    "Samuel Huntington",
+                    "Carl Oglesby",
+                    "Henry Kissinger",
+                    "Joseph Nye"
+                ],
+                "answer": "Carl Oglesby",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -104624,19 +104624,6 @@
             },
             {
                 "id": 8,
-                "question": "Q30. The Supreme Court barred construction on which floodplain?",
-                "options": [
-                    "Cauvery",
-                    "Brahmaputra only",
-                    "Yamuna only",
-                    "Ganga and its tributaries"
-                ],
-                "answer": "Ganga and its tributaries",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 9,
                 "question": "Q25. India\u2019s three-stage nuclear programme was designed by:",
                 "options": [
                     "Raja Ramanna",
@@ -104645,6 +104632,19 @@
                     "Homi J. Bhabha"
                 ],
                 "answer": "Homi J. Bhabha",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 9,
+                "question": "Q30. The Supreme Court barred construction on which floodplain?",
+                "options": [
+                    "Cauvery",
+                    "Brahmaputra only",
+                    "Yamuna only",
+                    "Ganga and its tributaries"
+                ],
+                "answer": "Ganga and its tributaries",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -104728,14 +104728,14 @@
             },
             {
                 "id": 16,
-                "question": "Q6. Under the India\u2013EU FTA, the EU provides preferential market access on about 97% of tariff lines, accounting for what share of India\u2019s export value?",
+                "question": "Q5. The Indian Memorial commemorating Indian soldiers of the First World War is at:",
                 "options": [
-                    "85%",
-                    "75%",
-                    "99.5%",
-                    "50%"
+                    "Arc de Triomphe",
+                    "Menin Gate, Ypres",
+                    "Waterloo Battlefield",
+                    "Brussels Grand Place"
                 ],
-                "answer": "99.5%",
+                "answer": "Menin Gate, Ypres",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -104754,45 +104754,6 @@
             },
             {
                 "id": 18,
-                "question": "Q1. Belgium and India agreed to support each other\u2019s UN Security Council non-permanent membership bids for which years (India; Belgium)?",
-                "options": [
-                    "2030\u201331; 2040\u201341",
-                    "2027\u201328; 2035\u201336",
-                    "2026\u201327; 2030\u201331",
-                    "2028\u201329; 2037\u201338"
-                ],
-                "answer": "2028\u201329; 2037\u201338",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 19,
-                "question": "Q2. Belgium\u2019s sovereign wealth fund SFPIM formalised a partnership with India\u2019s:",
-                "options": [
-                    "Sovereign Gold Fund",
-                    "National Investment and Infrastructure Fund (NIIF)",
-                    "NABARD",
-                    "SIDBI"
-                ],
-                "answer": "National Investment and Infrastructure Fund (NIIF)",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 20,
-                "question": "Q3. Belgium joined which Indian-led initiatives during the visit?",
-                "options": [
-                    "Quad and I2U2",
-                    "BRICS and SCO",
-                    "ISA and BIMSTEC",
-                    "IPOI and CDRI"
-                ],
-                "answer": "IPOI and CDRI",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 21,
                 "question": "Q15. The CBG Blending Obligation for FY 2027\u201328 is:",
                 "options": [
                     "1%",
@@ -104805,15 +104766,54 @@
                 "category": "Current Affairs"
             },
             {
-                "id": 22,
-                "question": "Q5. The Indian Memorial commemorating Indian soldiers of the First World War is at:",
+                "id": 19,
+                "question": "Q1. Belgium and India agreed to support each other\u2019s UN Security Council non-permanent membership bids for which years (India; Belgium)?",
                 "options": [
-                    "Arc de Triomphe",
-                    "Menin Gate, Ypres",
-                    "Waterloo Battlefield",
-                    "Brussels Grand Place"
+                    "2030\u201331; 2040\u201341",
+                    "2027\u201328; 2035\u201336",
+                    "2026\u201327; 2030\u201331",
+                    "2028\u201329; 2037\u201338"
                 ],
-                "answer": "Menin Gate, Ypres",
+                "answer": "2028\u201329; 2037\u201338",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 20,
+                "question": "Q2. Belgium\u2019s sovereign wealth fund SFPIM formalised a partnership with India\u2019s:",
+                "options": [
+                    "Sovereign Gold Fund",
+                    "National Investment and Infrastructure Fund (NIIF)",
+                    "NABARD",
+                    "SIDBI"
+                ],
+                "answer": "National Investment and Infrastructure Fund (NIIF)",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 21,
+                "question": "Q3. Belgium joined which Indian-led initiatives during the visit?",
+                "options": [
+                    "Quad and I2U2",
+                    "BRICS and SCO",
+                    "ISA and BIMSTEC",
+                    "IPOI and CDRI"
+                ],
+                "answer": "IPOI and CDRI",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 22,
+                "question": "Q6. Under the India\u2013EU FTA, the EU provides preferential market access on about 97% of tariff lines, accounting for what share of India\u2019s export value?",
+                "options": [
+                    "85%",
+                    "75%",
+                    "99.5%",
+                    "50%"
+                ],
+                "answer": "99.5%",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
@@ -104928,391 +104928,378 @@
         "questions": [
             {
                 "id": 1,
-                "question": "Q17. Section 8((g) of the RTI Act exempts information that would:",
-                "options": [
-                    "Endanger the life or physical safety of any person",
-                    "Breach legislative privilege",
-                    "Affect foreign relations",
-                    "Reveal Cabinet papers"
-                ],
-                "answer": "Endanger the life or physical safety of any person",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 2,
-                "question": "Q18. Section 10 of the RTI Act deals with:",
-                "options": [
-                    "Proactive disclosure",
-                    "Penalties",
-                    "Severability",
-                    "Appointment of PIOs"
-                ],
-                "answer": "Severability",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 3,
-                "question": "Q19. The UK Prime Minister announced plans to replace the House of Lords with an elected body called the:",
-                "options": [
-                    "National Council",
-                    "House of Commons Two",
-                    "Senate of the Nations and Regions",
-                    "Assembly of the Union"
-                ],
-                "answer": "Senate of the Nations and Regions",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 4,
-                "question": "Q20. The House of Lords has approximately how many members?",
+                "question": "The House of Lords has approximately how many members?",
                 "options": [
                     "792",
                     "245",
                     "650",
                     "1,000"
                 ],
-                "answer": "792",
+                "answer": "NOT AVAILABLE",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 2,
+                "question": "Section 8(1)(g) of the RTI Act exempts information that would:",
+                "options": [
+                    "Endanger the life or physical safety of any person",
+                    "Breach legislative privilege",
+                    "Affect foreign relations",
+                    "Reveal Cabinet papers"
+                ],
+                "answer": "NOT AVAILABLE",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 3,
+                "question": "Section 10 of the RTI Act deals with:",
+                "options": [
+                    "Proactive disclosure",
+                    "Penalties",
+                    "Severability",
+                    "Appointment of PIOs"
+                ],
+                "answer": "NOT AVAILABLE",
+                "explanation": "NOT AVAILABLE",
+                "category": "Current Affairs"
+            },
+            {
+                "id": 4,
+                "question": "The UK Prime Minister announced plans to replace the House of Lords with an elected body called the:",
+                "options": [
+                    "National Council",
+                    "House of Commons Two",
+                    "Senate of the Nations and Regions",
+                    "Assembly of the Union"
+                ],
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
                 "id": 5,
-                "question": "Q21. How many Lords Spiritual sit in the House of Lords?",
+                "question": "How many Lords Spiritual sit in the House of Lords?",
                 "options": [
                     "45",
                     "26",
                     "12",
                     "92"
                 ],
-                "answer": "26",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
                 "id": 6,
-                "question": "Q28. Samudra Prachet, inducted by the Indian Coast Guard, is a:",
+                "question": "Samudra Prachet, inducted by the Indian Coast Guard, is a:",
                 "options": [
                     "Frigate",
                     "Fast Patrol Vessel",
                     "Submarine",
                     "Pollution Control Vessel"
                 ],
-                "answer": "Pollution Control Vessel",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
                 "id": 7,
-                "question": "Q23. The Salisbury Convention provides that the Lords does not normally reject:",
+                "question": "The Salisbury Convention provides that the Lords does not normally reject:",
                 "options": [
                     "Any Money Bill",
                     "Any private bill",
                     "A government bill implementing a manifesto commitment",
                     "A constitutional bill"
                 ],
-                "answer": "A government bill implementing a manifesto commitment",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
                 "id": 8,
-                "question": "Q24. The Black Sea is bordered by how many countries?",
-                "options": [
-                    "Eight",
-                    "Five",
-                    "Six",
-                    "Four"
-                ],
-                "answer": "Six",
-                "explanation": "NOT AVAILABLE",
-                "category": "Current Affairs"
-            },
-            {
-                "id": 9,
-                "question": "Q25. The Montreux Convention, 1936 regulates passage through:",
+                "question": "The Montreux Convention, 1936 regulates passage through:",
                 "options": [
                     "The Strait of Hormuz",
                     "The Suez Canal",
                     "The Strait of Malacca",
                     "The Turkish Straits"
                 ],
-                "answer": "The Turkish Straits",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 10,
-                "question": "Q26. The Black Sea is the world\u2019s largest:",
+                "id": 9,
+                "question": "The Black Sea is the world\u2019s largest:",
                 "options": [
                     "Anoxic water body",
                     "Delta",
                     "Gulf",
                     "Freshwater lake"
                 ],
-                "answer": "Anoxic water body",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 11,
-                "question": "Q27. India\u2019s first commercial-scale REPM plant near Hyderabad has a capacity of:",
+                "id": 10,
+                "question": "India\u2019s first commercial-scale REPM plant near Hyderabad has a capacity of:",
                 "options": [
                     "50 MTPA",
                     "1,200 MTPA",
                     "500 MTPA",
                     "6,000 MTPA"
                 ],
-                "answer": "500 MTPA",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 12,
-                "question": "Q16. Section 8(of the RTI Act provides for:",
+                "id": 11,
+                "question": "Section 8(2) of the RTI Act provides for:",
                 "options": [
                     "Appeals",
                     "Cabinet paper exemption",
                     "Penalties",
                     "Public interest override"
                 ],
-                "answer": "Public interest override",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 13,
-                "question": "Q22. Under the Parliament Acts of 1911 and 1949, the Lords can generally delay most public bills for about:",
+                "id": 12,
+                "question": "Under the Parliament Acts of 1911 and 1949, the Lords can generally delay most public bills for about:",
                 "options": [
                     "Five years",
                     "Three months",
                     "One year",
                     "One month"
                 ],
-                "answer": "One year",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 14,
-                "question": "Q15. The Supreme Court held that information can be denied under which RTI section even after a chargesheet is filed, if disclosure would impede prosecution?",
+                "id": 13,
+                "question": "The Supreme Court held that information can be denied under which RTI section even after a chargesheet is filed, if disclosure would impede prosecution?",
                 "options": [
                     "Section 8(1)(a)",
                     "Section 8(1)(h)",
                     "Section 8(1)(j)",
                     "Section 24"
                 ],
-                "answer": "Section 8(1)(h)",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 15,
-                "question": "Q8. India received approximately how much in remittances in 2025?",
+                "id": 14,
+                "question": "India received approximately how much in remittances in 2025?",
                 "options": [
                     "$250.71 billion",
                     "$150.71 billion",
                     "$50.71 billion",
                     "$15.07 billion"
                 ],
-                "answer": "$150.71 billion",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 16,
-                "question": "Q13. The Global Compact for Migration was adopted in 2018 at:",
+                "id": 15,
+                "question": "The Global Compact for Migration was adopted in 2018 at:",
                 "options": [
                     "Geneva",
                     "New York",
                     "Nairobi",
                     "Marrakech, Morocco"
                 ],
-                "answer": "Marrakech, Morocco",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 17,
-                "question": "Q12. Pravasi Bharatiya Bima Yojana provides insurance of how much in cases of accidental death or permanent disability?",
+                "id": 16,
+                "question": "Pravasi Bharatiya Bima Yojana provides insurance of how much in cases of accidental death or permanent disability?",
                 "options": [
                     "\u20b91 lakh",
                     "\u20b910 lakh",
                     "\u20b950 lakh",
                     "\u20b95 lakh"
                 ],
-                "answer": "\u20b910 lakh",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 18,
-                "question": "Q11. The eMigrate portal was launched in:",
+                "id": 17,
+                "question": "The eMigrate portal was launched in:",
                 "options": [
                     "2005",
                     "1983",
                     "2015",
                     "2025"
                 ],
-                "answer": "2015",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 19,
-                "question": "Q10. Union List Entry 19 relates to:",
+                "id": 18,
+                "question": "Union List Entry 19 relates to:",
                 "options": [
                     "Defence",
                     "Inter-State migration",
                     "Census",
                     "Admission into, emigration from and expulsion from India, and passports and visas"
                 ],
-                "answer": "Admission into, emigration from and expulsion from India, and passports and visas",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 20,
-                "question": "Q9. Advanced economies account for approximately what share of India\u2019s remittances?",
+                "id": 19,
+                "question": "Advanced economies account for approximately what share of India\u2019s remittances?",
                 "options": [
                     "71.2%",
                     "21.2%",
                     "51.2%",
                     "37.9%"
                 ],
-                "answer": "51.2%",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 21,
-                "question": "Q7. India is the world\u2019s largest country of origin for international migrants, with approximately how many emigrants?",
+                "id": 20,
+                "question": "India is the world\u2019s largest country of origin for international migrants, with approximately how many emigrants?",
                 "options": [
                     "18.5 million",
                     "85 million",
                     "1.85 million",
                     "185 million"
                 ],
-                "answer": "18.5 million",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 22,
-                "question": "Q6. Which agency acts as India\u2019s National Central Bureau for Interpol?",
+                "id": 21,
+                "question": "Which agency acts as India\u2019s National Central Bureau for Interpol?",
                 "options": [
                     "CBI",
                     "ED",
                     "NCB",
                     "NIA"
                 ],
-                "answer": "CBI",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 23,
-                "question": "Q5. A Red Corner Notice issued by Interpol is:",
+                "id": 22,
+                "question": "A Red Corner Notice issued by Interpol is:",
                 "options": [
                     "An international arrest warrant",
                     "Not an international arrest warrant",
                     "A visa ban",
                     "A court order"
                 ],
-                "answer": "Not an international arrest warrant",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 24,
-                "question": "Q4. Under the principle of speciality, an extradited person can generally be prosecuted:",
+                "id": 23,
+                "question": "Under the principle of speciality, an extradited person can generally be prosecuted:",
                 "options": [
                     "Only in a third country",
                     "For any offence",
                     "Only after serving a sentence",
                     "Only for the offences for which extradition was granted"
                 ],
-                "answer": "Only for the offences for which extradition was granted",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 25,
-                "question": "Q3. The principle that conduct must be an offence in both countries for extradition is called:",
+                "id": 24,
+                "question": "The principle that conduct must be an offence in both countries for extradition is called:",
                 "options": [
                     "Speciality",
                     "Dual criminality",
                     "Reciprocity",
                     "Non-refoulement"
                 ],
-                "answer": "Dual criminality",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 26,
-                "question": "Q2. Multilateral conventions may be notified as extradition arrangements under which section of the Extradition Act, 1962?",
+                "id": 25,
+                "question": "Multilateral conventions may be notified as extradition arrangements under which section of the Extradition Act, 1962?",
                 "options": [
                     "Section 12",
                     "Section 3(4)",
                     "Section 21",
                     "Section 5"
                 ],
-                "answer": "Section 3(4)",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 27,
-                "question": "Q1. Extradition in India is primarily governed by the:",
+                "id": 26,
+                "question": "Extradition in India is primarily governed by the:",
                 "options": [
                     "Extradition Act, 1962",
                     "Passports Act, 1967",
                     "Foreigners Act, 1946",
                     "Indian Penal Code, 1860"
                 ],
-                "answer": "Extradition Act, 1962",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 28,
-                "question": "Q29. The Indian Coast Guard maintains which plan for oil-spill response?",
+                "id": 27,
+                "question": "The Indian Coast Guard maintains which plan for oil-spill response?",
                 "options": [
                     "National Disaster Management Plan",
                     "National Oil Spill Disaster Contingency Plan (NOS-DCP)",
                     "Coastal Zone Plan",
                     "National Defence Plan"
                 ],
-                "answer": "National Oil Spill Disaster Contingency Plan (NOS-DCP)",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 29,
-                "question": "Q14. The UN Convention on Migrant Workers, 1990:",
+                "id": 28,
+                "question": "The UN Convention on Migrant Workers, 1990:",
                 "options": [
                     "Has been ratified by India",
                     "Was drafted by India",
                     "Applies only to GCC countries",
                     "Has not been ratified by India"
                 ],
-                "answer": "Has not been ratified by India",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             },
             {
-                "id": 30,
-                "question": "Q30. Tulaipanji and Gobindobhog rice, whose first export to the USA was facilitated by APEDA, are from:",
+                "id": 29,
+                "question": "Tulaipanji and Gobindobhog rice, whose first export to the USA was facilitated by APEDA, are from:",
                 "options": [
                     "Uttar Pradesh",
                     "West Bengal",
                     "Punjab",
                     "Karnataka"
                 ],
-                "answer": "West Bengal",
+                "answer": "NOT AVAILABLE",
                 "explanation": "NOT AVAILABLE",
                 "category": "Current Affairs"
             }
